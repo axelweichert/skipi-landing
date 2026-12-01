@@ -1,5 +1,8 @@
 # Changelog – Skipi Landing Page
 
+## [1.3.82] – 2026-12-01 (OWL-2676)
+- Skipi für Mac 1.0.1 zum Download: signiert und von Apple notarisiert. Der Hinweis „Rechtsklick → Öffnen“ entfällt in allen sechs Sprachen.
+
 ## [1.3.81] – 2026-11-18 (OWL-2559)
 - Kontaktformular gegen Werbung geschützt: Cloudflare Turnstile (lädt erst beim Öffnen des Kontaktfensters), Inhaltsprüfung, nur noch Aufrufe von der eigenen Seite, Angaben werden in der Mail maskiert. Datenschutzerklärung ergänzt.
 
