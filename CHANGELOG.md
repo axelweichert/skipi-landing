@@ -1,5 +1,8 @@
 # Changelog – Skipi Landing Page
 
+## [1.3.83] – 2026-12-02 (OWL-2676)
+- „Für macOS laden“ liefert jetzt die notarisierte DMG (Skipi-mac.dmg) statt der Zip-Datei. Hinweistext in allen sechs Sprachen angepasst. Die Zip-Datei bleibt erreichbar.
+
 ## [1.3.82] – 2026-12-01 (OWL-2676)
 - Skipi für Mac 1.0.1 zum Download: signiert und von Apple notarisiert. Der Hinweis „Rechtsklick → Öffnen“ entfällt in allen sechs Sprachen.
 
