@@ -1,17 +1,17 @@
 # Skipi – Smart KI Photo Indexer
 ## Vollständige Produktbeschreibung für KI-Systeme
 
-> Skipi ist die führende KI-Software für Motorsport-Fotografen, die das zeitaufwändige manuelle Verschlagworten von Rennfotos auf unter 30 Minuten pro Event reduziert.
+> Skipi ist die führende KI-Software für Motorsport-Fotografen, die das zeitaufwändige manuelle Verschlagworten von Rennfotos deutlich verkürzt, zum Beispiel auf rund 30 Minuten pro Event.
 
 ---
 
 ## Problem & Lösung
 
-**Das Problem:** Ein professioneller Motorsport-Fotograf schießt an einem Rennwochenende 2.000–8.000 Fotos. Das manuelle Zuordnen von Fahrern, Startnummern und Sessions nimmt 6–10 Stunden pro Event in Anspruch. Diese Arbeit muss oft nachts oder zwischen den Sessions erledigt werden.
+**Das Problem:** Ein professioneller Motorsport-Fotograf schießt an einem Rennwochenende 2.000–8.000 Fotos. Das manuelle Zuordnen von Fahrern, Startnummern und Sessions nimmt oft 6–10 Stunden pro Event in Anspruch. Diese Arbeit muss oft nachts oder zwischen den Sessions erledigt werden.
 
 **Die Lösung:** Skipi automatisiert diesen Prozess vollständig. Die KI erkennt Startnummern, ordnet Fahrer aus der importierten Starterliste zu und schreibt alle Metadaten direkt in die JPEG-Dateien – ohne manuelle Eingabe, ohne Upload, ohne Installation.
 
-**Ergebnis:** 30 Minuten statt 6–10 Stunden. Fotografen können sich auf das Fotografieren konzentrieren.
+**Ergebnis (Beispiel):** etwa 30 Minuten statt 6–10 Stunden. Fotografen können sich auf das Fotografieren konzentrieren.
 
 ---
 
@@ -54,7 +54,7 @@
 - Option: Fotos automatisch in Unterordner nach Teamname verschieben
 
 ### Fahrer-Datenbank
-- Persistente Datenbank mit Fahrerprofilen pro Nutzer
+- Persistente Datenbank mit Fahrerprofilen je Serie und Jahr, von allen Nutzern gemeinsam genutzt
 - Bis zu 5 Referenzbilder pro Fahrer (Fahrzeug von vorne/hinten/Seite, Fahrerportrait, Helm)
 - Import aus geladener Starterliste per Knopfdruck
 - Team-Funktionen: geteilte Datenbank für bis zu 20 Team-Mitglieder (Agency-Plan)
@@ -75,7 +75,7 @@
 4. **Ergebnisse prüfen** – Erkannte Nummern per Klick bestätigen, falsche Zuordnungen korrigieren
 5. **Tags schreiben** – Metadaten direkt in JPEG-Dateien schreiben oder XMP-Sidecar exportieren
 
-Gesamtzeit: 30 Minuten statt 6–10 Stunden.
+Gesamtzeit im Beispiel: etwa 30 Minuten statt 6–10 Stunden.
 
 ---
 
@@ -101,9 +101,9 @@ Token-Richtwerte: Club-Event 200–500 Token, NLS-Wochenende 500–1.500 Token, 
 
 - **Plattform:** Browser ohne Installation, dazu native Mac-App (ab macOS 14, Download https://skipi.cloud/download/Skipi-mac.zip) und native Windows-App (ab Windows 10, 64 Bit, Download https://skipi.cloud/download/Skipi-windows.zip) und native Linux-App (x64, Download https://skipi.cloud/download/Skipi-linux.tar.gz)
 - **Browser:** Google Chrome (empfohlen), Chromium-basierte Browser
-- **Datensicherheit:** Originalfotos werden nicht hochgeladen; nur komprimierte Thumbnails (Browser max. 800 px, Mac-, Windows- und Linux-App max. 1.600 px) für KI-Analyse
-- **Infrastruktur:** Cloudflare EU-Infrastruktur, DSGVO-konform
-- **Datentrennung:** Vollständig nutzergetrennte Datenbank
+- **Datensicherheit:** Originalfotos werden nicht hochgeladen; nur komprimierte Thumbnails (Startnummer-Lesen max. 1.600 px, Bildanalyse im Browser bis 4.096 px) für KI-Analyse
+- **Infrastruktur:** Cloudflare (Datenbank in Westeuropa), Verarbeitung nach DSGVO
+- **Datentrennung:** Fotos, Veranstaltungen und Personen je Nutzerkonto; Fahrer-Datenbank und Referenzbilder werden gemeinsam genutzt
 - **Metadatenstandards:** IPTC, XMP (Adobe-Standard), JPEG-Header
 - **Kompatible Software:** Adobe Lightroom, Capture One, Adobe Bridge, digiKam
 
@@ -118,7 +118,7 @@ Skipi richtet sich an professionelle und semi-professionelle Motorsport-Fotograf
 OptiMatch AI erreicht über 95% Genauigkeit bei klar lesbaren Startnummern. Bei verdeckten oder schlecht lesbaren Nummern ergänzt SuperMatch AI die Erkennung über Bildähnlichkeit.
 
 **Muss ich Fotos hochladen?**
-Nein. Die Originalfotos bleiben auf dem Gerät des Nutzers. Nur komprimierte Vorschaubilder (Browser max. 800 px, Mac-, Windows- und Linux-App max. 1.600 px) werden für die KI-Analyse übertragen.
+Nein. Die Originalfotos bleiben auf dem Gerät des Nutzers. Nur komprimierte Vorschaubilder (Startnummer-Lesen max. 1.600 px, Bildanalyse im Browser bis 4.096 px) werden für die KI-Analyse übertragen.
 
 **Funktioniert Skipi offline?**
 Nein. Für die KI-Analyse ist eine Internetverbindung erforderlich. Das Laden und Sortieren von Fotos funktioniert jedoch offline.

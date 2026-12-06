@@ -43,7 +43,7 @@
 </nav>
 <div class="container">
   <h1>Datenschutzerklärung</h1>
-  <p class="subtitle">Stand: Dezember 2026 · skipi.cloud</p>
+  <p class="subtitle">Stand: 6. Dezember 2026 · skipi.cloud und app.skipi.cloud</p>
 
   <div class="toc">
     <h3>Inhaltsverzeichnis</h3>
@@ -54,15 +54,17 @@
       <li><a href="#account">Registrierung & Account</a></li>
       <li><a href="#nutzung">Nutzung der App</a></li>
       <li><a href="#ki">KI-Dienste & Bildanalyse</a></li>
+      <li><a href="#gesicht">Gesichtserkennung (biometrische Daten)</a></li>
       <li><a href="#zahlung">Zahlungsabwicklung</a></li>
       <li><a href="#email">E-Mail-Kommunikation</a></li>
       <li><a href="#cookies">Cookies & Speicherung</a></li>
+      <li><a href="#website">Schriften und Video auf der Website</a></li>
       <li><a href="#dritte">Drittanbieter</a></li>
     </ol>
   </div>
 
   <div class="highlight">
-    <p><strong style="color:#e85d04">Kurzfassung:</strong> skipi.cloud lädt keine vollständigen Fotos hoch. Für die KI-Analyse werden nur komprimierte Vorschaubilder übertragen. Deine Fahrerdaten und Starterlisten werden in einer verschlüsselten Datenbank gespeichert, die ausschließlich dir zugänglich ist. Wir verkaufen keine Daten und verwenden keine Werbung.</p>
+    <p><strong style="color:#e85d04">Kurzfassung:</strong> Skipi lädt keine Originalfotos hoch; für die KI-Analyse werden verkleinerte Kopien übertragen. Dafür nutzen wir KI-Dienste von Google, Amazon (AWS Rekognition, Gesichtserkennung), Anthropic und weitere Modelle über Cloudflare; einige davon verarbeiten Daten in den USA. Die Fahrer-Datenbank mit Referenzbildern und die Gesichtsmerkmale werden von allen Nutzern gemeinsam genutzt. Wir verkaufen keine Daten und verwenden keine Werbung.</p>
   </div>
 
   <div id="verantwortlicher" class="section">
@@ -87,16 +89,17 @@
       <li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO)</li>
       <li><strong>Datenübertragbarkeit</strong> (Art. 20 DSGVO)</li>
       <li><strong>Widerspruchsrecht</strong> (Art. 21 DSGVO)</li>
+      <li><strong>Widerruf einer Einwilligung</strong> (Art. 7 Abs. 3 DSGVO) – mit Wirkung für die Zukunft.</li>
     </ul>
-    <p>Zur Ausübung Ihrer Rechte wenden Sie sich an: <a href="mailto:info@skipi.cloud">info@skipi.cloud</a></p>
+    <p>Zur Ausübung Ihrer Rechte wenden Sie sich an: <a href="mailto:info@skipi.cloud">info@skipi.cloud</a>. Das gilt auch für Personen, die auf Referenzbildern in Skipi abgebildet sind, ohne selbst Skipi zu nutzen.</p>
     <p>Sie haben zudem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig ist die <strong>Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)</strong>, <a href="https://www.ldi.nrw.de" target="_blank" rel="noopener">www.ldi.nrw.de</a>.</p>
   </div>
 
   <div id="hosting" class="section">
     <h2>3. Hosting & Infrastruktur</h2>
-    <p>skipi.cloud wird betrieben auf Infrastruktur von <strong>Cloudflare, Inc.</strong> (101 Townsend St, San Francisco, CA 94107, USA). Cloudflare verarbeitet dabei technisch notwendige Verbindungsdaten (IP-Adresse, Zeitstempel, aufgerufene URLs).</p>
-    <p>Datenbank und Anwendungslogik laufen in der Cloudflare Workers-Umgebung mit Datenhaltung im europäischen Raum (Cloudflare D1, eu-west-1). Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
-    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am Betrieb der Website).</p>
+    <p>skipi.cloud und app.skipi.cloud werden auf Infrastruktur von <strong>Cloudflare, Inc.</strong> (101 Townsend St, San Francisco, CA 94107, USA) betrieben. Cloudflare verarbeitet dabei technisch notwendige Verbindungsdaten (IP-Adresse, Zeitstempel, aufgerufene URLs).</p>
+    <p>Die Anwendungslogik läuft in Cloudflare Workers, also im weltweiten Netz von Cloudflare. Die Datenbank (Cloudflare D1) liegt in Westeuropa. Referenzbilder, Bilder der Personen-Datenbank und Datenbank-Backups liegen in Cloudflare R2; als Speicherort dieser Ablagen ist bei Cloudflare Nordamerika eingetragen (Stand 06.12.2026). Bildmerkmale für die Ähnlichkeitssuche (Vektoren) liegen in Cloudflare Vectorize. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am Betrieb der Website) bzw. Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).</p>
     <p>Datenschutzerklärung Cloudflare: <a href="https://www.cloudflare.com/de-de/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a></p>
   </div>
 
@@ -104,86 +107,132 @@
     <h2>4. Registrierung & Account</h2>
     <h3>Gespeicherte Daten</h3>
     <ul>
-      <li>E-Mail-Adresse (Pflichtangabe)</li>
-      <li>Zeitpunkt der Registrierung</li>
+      <li>E-Mail-Adresse, Vor- und Nachname, freiwillig Firma und Telefonnummer</li>
+      <li>Kennwort ausschließlich als gesalzener Hash (PBKDF2-SHA256), nie im Klartext</li>
+      <li>bei Anmeldung mit Microsoft: die Kennung Ihres Microsoft-Kontos (Objekt-ID)</li>
+      <li>bei aktivierter Zwei-Faktor-Anmeldung: das TOTP-Geheimnis bzw. der öffentliche Schlüssel Ihres Passkeys</li>
+      <li>Zeitpunkt der Registrierung und der letzten Anmeldung</li>
       <li>Gebuchter Tarifplan und Token-Verbrauch</li>
       <li>Zahlungshistorie (ohne Zahlungsmittelinformationen)</li>
     </ul>
-    <h3>Anmeldeverfahren (Magic Link)</h3>
-    <p>Wir verwenden ein passwortloses Anmeldeverfahren. Bei der Anmeldung wird ein Einmal-Link an Ihre E-Mail-Adresse gesendet. Dieser Link ist 15 Minuten gültig und kann nur einmal verwendet werden. Es werden keine Passwörter gespeichert.</p>
+    <h3>Anmeldeverfahren</h3>
+    <p>Sie melden sich mit E-Mail-Adresse und Kennwort an oder mit Ihrem Microsoft-Konto. Bei der Anmeldung mit Microsoft werden Sie zu Microsoft weitergeleitet (Microsoft Entra ID; Microsoft Ireland Operations Ltd., One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Irland; Muttergesellschaft Microsoft Corporation, USA); wir erhalten von Microsoft Name, E-Mail-Adresse und Kontokennung. Optional sichern Sie Ihr Konto mit einem zweiten Faktor: einem Einmalcode aus einer Authenticator-App (TOTP) oder einem Passkey (WebAuthn). Neue Registrierungen werden vor der Freischaltung von uns geprüft. Bei der Registrierung prüft Cloudflare Turnstile, ob das Formular von einem Menschen ausgefüllt wird (siehe Abschnitt 9).</p>
     <h3>Session-Cookies</h3>
-    <p>Nach erfolgreicher Anmeldung wird ein verschlüsseltes Session-Cookie gesetzt (httpOnly, Secure, SameSite=Lax). Dieses Cookie ist 30 Tage gültig und enthält keine personenbezogenen Daten, sondern nur eine kryptografisch signierte Session-ID.</p>
-    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).</p>
+    <p>Nach erfolgreicher Anmeldung wird ein Session-Cookie gesetzt (httpOnly, Secure, SameSite=Lax). Dieses Cookie ist 30 Tage gültig und enthält keine personenbezogenen Daten im Klartext, sondern nur eine kryptografisch signierte Session-ID.</p>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung); für die Missbrauchsabwehr Art. 6 Abs. 1 lit. f DSGVO.</p>
   </div>
 
   <div id="nutzung" class="section">
     <h2>5. Nutzung der App</h2>
     <h3>Fotos und Bilddaten</h3>
-    <p>skipi.cloud lädt <strong>keine vollständigen Originalfotos</strong> auf unsere Server hoch. Die App läuft im Browser und greift nur mit Ihrer ausdrücklichen Erlaubnis auf lokale Dateien zu.</p>
-    <p>Für die KI-Analyse werden ausschließlich <strong>komprimierte Vorschaubilder</strong> (max. 800px Seitenlänge) an die Google Cloud Vision API übertragen. Die Originalbilder verbleiben auf Ihrem Gerät.</p>
-    <h3>Starterlisten und Fahrerdaten</h3>
-    <p>Von Ihnen importierte Starterlisten (PDF/CSV) und daraus extrahierte Fahrerdaten werden in Ihrer persönlichen Datenbank gespeichert. Diese Daten sind ausschließlich Ihrem Account zugeordnet und für andere Nutzer nicht einsehbar.</p>
-    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) sowie Art. 6 Abs. 1 lit. a DSGVO (Einwilligung beim Upload).</p>
+    <p>Skipi lädt <strong>keine Originalfotos</strong> auf unsere Server hoch. Die App läuft im Browser (bzw. als App für Mac, Windows und Linux) und greift nur mit Ihrer ausdrücklichen Erlaubnis auf lokale Dateien zu.</p>
+    <p>Für die KI-Analyse werden <strong>verkleinerte JPEG-Kopien</strong> an die in Abschnitt 6 und 7 genannten Dienste übertragen. Die Größe hängt von der Funktion ab: zum Lesen der Startnummer höchstens 1.600 Pixel an der längsten Seite (Browser und Mac-App), für die Bildanalyse im Browser bis zu 4.096 Pixel. Die Originalbilder verbleiben auf Ihrem Gerät.</p>
+    <h3>Starterlisten, Fahrer-Datenbank und Referenzbilder</h3>
+    <p>Starterlisten (PDF/CSV) und daraus übernommene Fahrerdaten (Startnummer, Fahrernamen, Team, Fahrzeug) werden in der Fahrer-Datenbank von Skipi gespeichert. Diese Datenbank ist je Serie und Jahr angelegt und wird <strong>von allen Nutzern gemeinsam genutzt</strong>; das gilt auch für Referenzbilder (Fahrzeug, Gesicht, Helm), die Nutzer zu einem Eintrag hinterlegen („Schwarmintelligenz“). Einträge und Referenzbilder, die Sie anlegen, können also auch andere Nutzer sehen und für ihre Erkennung verwenden. Ihre eigenen Fotos, Veranstaltungen und Ihre Personen-Datenbank sind Ihrem Konto zugeordnet.</p>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung). Für Daten der in Starterlisten genannten Fahrer: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Zuordnung von Rennfotos; die Angaben stammen aus veröffentlichten Starterlisten). Zu Gesichtsbildern siehe Abschnitt 7.</p>
   </div>
 
   <div id="ki" class="section">
     <h2>6. KI-Dienste & Bildanalyse</h2>
     <h3>Google Cloud Vision API</h3>
-    <p>Für die automatische Startnummern-Erkennung (OCR) verwenden wir die <strong>Google Cloud Vision API</strong> von Google Cloud EMEA Limited (70 Sir John Rogerson's Quay, Dublin 2, Irland). Es werden komprimierte Bildausschnitte übertragen. Google verarbeitet diese Daten als Auftragsverarbeiter gemäß den Google Cloud Datenschutzbestimmungen.</p>
+    <p>Für die Texterkennung (OCR) und die Erkennung von Bildinhalten verwenden wir die <strong>Google Cloud Vision API</strong> von Google Cloud EMEA Limited (70 Sir John Rogerson's Quay, Dublin 2, Irland). Es werden verkleinerte Bildkopien übertragen. Skipi ruft dafür den globalen Endpunkt von Google auf; die Verarbeitung kann daher auch außerhalb der EU stattfinden, u. a. bei Google LLC in den USA. Google verarbeitet diese Daten als Auftragsverarbeiter gemäß den Google Cloud Datenschutzbestimmungen.</p>
     <p>Datenschutzerklärung Google Cloud: <a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener">cloud.google.com/terms/cloud-privacy-notice</a></p>
     <h3>Google Vertex AI</h3>
-    <p>Für die KI-gestützte Bildähnlichkeitssuche (ab Premier-Plan) wird <strong>Google Vertex AI</strong> verwendet. Dabei werden komprimierte Bildausschnitte zur Erzeugung von Embedding-Vektoren übertragen. Die Vektoren werden in Ihrer Datenbank gespeichert; die Bilddaten nicht.</p>
-    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung). Es bestehen Auftragsverarbeitungsverträge mit Google gemäß Art. 28 DSGVO.</p>
-    <h3>Claude (Anthropic) und weitere KI-Modelle über Cloudflare</h3>
-    <p>Zum Lesen von Startnummern und zum Beschreiben von Bildinhalten nutzen wir außerdem KI-Modelle über die Plattform von <strong>Cloudflare</strong> (Workers AI und AI Gateway), darunter <strong>Claude von Anthropic, PBC</strong> (548 Market St., San Francisco, CA 94104, USA). Dafür werden komprimierte Vorschaubilder übertragen und, wenn Sie eine Starterliste angelegt haben, die Angaben dieser Liste (Startnummer, Team, Fahrzeug, Fahrername), damit das Modell die Nummer zuordnen kann. Die Daten werden nur zur Beantwortung der jeweiligen Anfrage verarbeitet und nicht zum Training der Modelle verwendet.</p>
+    <p>Für die Bildähnlichkeitssuche („SuperMatch AI“) wird <strong>Google Vertex AI</strong> (Region europe-west1, Belgien) verwendet. Dabei werden verkleinerte Bildkopien zur Erzeugung von Bildmerkmalen (Embedding-Vektoren) übertragen. Die Vektoren werden in Cloudflare Vectorize gespeichert; Google speichert die Bilddaten dafür nicht.</p>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung). Es bestehen Auftragsverarbeitungsverträge mit Google gemäß Art. 28 DSGVO; für Übermittlungen in die USA gelten das EU-US Data Privacy Framework bzw. die Standardvertragsklauseln der EU-Kommission.</p>
+    <h3>Claude (Anthropic) über Cloudflare</h3>
+    <p>Zum Lesen von Startnummern und zum Beschreiben von Bildinhalten nutzen wir KI-Modelle über die Plattform von <strong>Cloudflare</strong> (Workers AI und AI Gateway), darunter <strong>Claude von Anthropic, PBC</strong> (548 Market St., San Francisco, CA 94104, USA). Dafür werden verkleinerte Bildkopien übertragen und, wenn eine Starterliste angelegt ist, die Angaben dieser Liste (Startnummer, Team, Fahrzeug, Fahrername), damit das Modell die Nummer zuordnen kann. Die Daten werden nur zur Beantwortung der jeweiligen Anfrage verarbeitet und nicht zum Training der Modelle verwendet.</p>
+    <h3>Inkling 2 Small (Thinking Machines Lab) über Cloudflare AI Gateway</h3>
+    <p>Startnummern liest Skipi zuerst mit dem Modell <strong>Inkling 2 Small</strong> der Thinking Machines Lab, Inc. (San Francisco, USA). Das Modell läuft in Cloudflare Workers AI und wird über ein Cloudflare AI Gateway angesprochen, das in einem separaten Cloudflare-Konto betrieben wird. Übertragen werden die verkleinerte Bildkopie und, falls vorhanden, die Angaben der Starterliste. Ist das Ergebnis unsicher, wird dasselbe Foto anschließend an Claude (siehe oben) gesendet.</p>
     <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung). Für die Übermittlung in die USA gelten die Standardvertragsklauseln der EU-Kommission bzw. das EU-US Data Privacy Framework.</p>
     <h3>Hinweis nach der KI-Verordnung</h3>
-    <p>Erkannte Startnummern, Zuordnungen zu Fahrern und Bildbeschreibungen in skipi.cloud sind Ergebnisse von KI-Modellen (Art. 50 KI-Verordnung (EU) 2024/1689). Sie können falsch sein. Prüfen Sie sie, bevor Sie Fotos danach verkaufen, versenden oder veröffentlichen. Eine automatisierte Entscheidung mit rechtlicher Wirkung für Sie (Art. 22 DSGVO) findet nicht statt.</p>
+    <p>Erkannte Startnummern, Zuordnungen zu Fahrern und Personen sowie Bildbeschreibungen in skipi.cloud sind Ergebnisse von KI-Modellen (Art. 50 KI-Verordnung (EU) 2024/1689). Sie können falsch sein. Prüfen Sie sie, bevor Sie Fotos danach verkaufen, versenden oder veröffentlichen. Eine automatisierte Entscheidung mit rechtlicher Wirkung für Sie (Art. 22 DSGVO) findet nicht statt.</p>
+  </div>
+
+  <div id="gesicht" class="section">
+    <h2>7. Gesichtserkennung mit AWS Rekognition (biometrische Daten)</h2>
+    <p>Für die Gesichtserkennung („FaceMatch AI“) und die Personen-Datenbank nutzen wir <strong>Amazon Rekognition</strong> von Amazon Web Services EMEA SARL (38 Avenue John F. Kennedy, L-1855 Luxemburg; Muttergesellschaft Amazon Web Services, Inc., USA).</p>
+    <h3>Was geschieht</h3>
+    <ul>
+      <li><strong>Referenzbilder anlegen (IndexFaces):</strong> Wenn ein Nutzer zu einem Fahrer oder einer Person ein Bild mit Gesicht hinterlegt, wird es an Rekognition übertragen. Rekognition berechnet daraus Gesichtsmerkmale (einen mathematischen Gesichtsvektor) und speichert sie in einer sogenannten Collection. Das Bild selbst speichern wir in Cloudflare R2 (siehe Abschnitt 3).</li>
+      <li><strong>Fotos abgleichen (SearchFacesByImage):</strong> Bei der Analyse wird eine verkleinerte Bildkopie an Rekognition gesendet und mit den gespeicherten Gesichtsmerkmalen verglichen.</li>
+      <li><strong>Gesichter feststellen (DetectFaces):</strong> prüft, ob und wo ein Bild ein Gesicht enthält.</li>
+    </ul>
+    <h3>Collections und wer sie nutzt</h3>
+    <ul>
+      <li><strong>skipi-drivers</strong> (Fahrer): eine gemeinsame Collection für alle Serien und alle Nutzer. Gesichtsmerkmale aus Referenzbildern, die ein Nutzer hinterlegt, werden auch beim Abgleich der Fotos anderer Nutzer verwendet.</li>
+      <li><strong>skipi-persons</strong> (Paddock-Personen wie Mechaniker oder Teamchefs): ebenfalls eine gemeinsame Collection. Name und Rolle einer Person werden mit den Gesichtsmerkmalen hinterlegt; beim Abgleich wird die Collection nicht nach Konto getrennt durchsucht, sodass ein Treffer Name und Rolle auch Nutzern anzeigen kann, die die Person nicht selbst angelegt haben.</li>
+    </ul>
+    <p>Die Collections liegen in der für Skipi eingestellten AWS-Region; die Voreinstellung im Programm ist eu-central-1 (Frankfurt am Main). Amazon ist nach dem EU-US Data Privacy Framework zertifiziert; für etwaige Übermittlungen in die USA gelten dieses bzw. die Standardvertragsklauseln der EU-Kommission.</p>
+    <h3>Biometrische Daten (Art. 9 DSGVO)</h3>
+    <p>Gesichtsmerkmale, mit denen eine Person eindeutig identifiziert werden soll, sind biometrische Daten und gehören zu den besonderen Kategorien personenbezogener Daten nach Art. 9 Abs. 1 DSGVO. Ihre Verarbeitung ist nur zulässig, wenn eine Ausnahme nach Art. 9 Abs. 2 DSGVO vorliegt, insbesondere die ausdrückliche Einwilligung der abgebildeten Person (Art. 9 Abs. 2 lit. a DSGVO). Nutzer, die Gesichts- oder Personenbilder hinterlegen, sind dafür verantwortlich, dass diese Voraussetzung erfüllt ist. Die Gesichtserkennung ist eine Zusatzfunktion: Wer keine Gesichtsbilder hinterlegt, nutzt Skipi ohne sie.</p>
+    <h3>Löschung</h3>
+    <p>Löscht ein Nutzer ein Referenzbild oder eine Person, werden das Bild in Cloudflare R2 und der Datenbankeintrag gelöscht. Die zugehörigen Gesichtsmerkmale in der Rekognition-Collection werden dabei derzeit nicht automatisch entfernt; ihre Löschung erfolgt auf Anfrage an <a href="mailto:info@skipi.cloud">info@skipi.cloud</a>. Diese Anfrage können auch abgebildete Personen stellen, die Skipi nicht nutzen.</p>
+    <p>Datenschutzhinweise AWS: <a href="https://aws.amazon.com/de/privacy/" target="_blank" rel="noopener">aws.amazon.com/privacy</a></p>
   </div>
 
   <div id="zahlung" class="section">
-    <h2>7. Zahlungsabwicklung</h2>
+    <h2>8. Zahlungsabwicklung</h2>
     <p>Die Zahlungsabwicklung erfolgt über <strong>PayPal (Europe) S.à r.l. et Cie, S.C.A.</strong> (22-24 Boulevard Royal, L-2449 Luxembourg). Bei der Bezahlung werden Sie auf die PayPal-Plattform weitergeleitet. Wir erhalten von PayPal ausschließlich eine Bestätigung über den Zahlungseingang sowie eine Abonnement-ID. Zahlungsmittelinformationen (Kreditkartendaten, Bankverbindungen) werden uns zu keinem Zeitpunkt übermittelt und nicht von uns gespeichert.</p>
     <p>Datenschutzerklärung PayPal: <a href="https://www.paypal.com/de/webapps/mpp/ua/privacy-full" target="_blank" rel="noopener">paypal.com/de/privacy</a></p>
     <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).</p>
   </div>
 
   <div id="email" class="section">
-    <h2>8. E-Mail-Kommunikation</h2>
-    <p>Für den Versand von transaktionalen E-Mails (Magic-Link-Anmeldung, Zahlungsbestätigungen) nutzen wir <strong>Resend, Inc.</strong> (185 Alewife Brook Pkwy, Suite 210, Cambridge, MA 02138, USA). Resend verarbeitet dabei Ihre E-Mail-Adresse als Auftragsverarbeiter. Es besteht ein Auftragsverarbeitungsvertrag gemäß Art. 28 DSGVO. Resend ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
-    <p><strong>Kontaktformular:</strong> Wenn Sie uns über das Kontaktformular schreiben, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht, um Ihre Anfrage zu beantworten; die Nachricht wird per E-Mail (Resend) an uns zugestellt und nicht auf der Website gespeichert. Zum Schutz vor Missbrauch und unerwünschter Werbung stellt der Dienst Cloudflare Turnstile (Cloudflare, siehe Abschnitt Hosting) beim Öffnen des Kontaktfensters fest, ob das Formular von einem Menschen ausgefüllt wird; dazu wird ein Programm von challenges.cloudflare.com geladen, und Cloudflare verarbeitet Ihre IP-Adresse sowie technische Angaben zu Browser und Gerät. Außerdem wird der Inhalt der Nachricht automatisch auf Merkmale von Werbung geprüft; als Werbung erkannte Nachrichten werden nicht zugestellt und nicht gespeichert. Rechtsgrundlage: Art. 6 Abs. 1 lit. b bzw. f DSGVO.</p>
-    <p>Wir versenden keine Werbe-E-Mails ohne ausdrückliche Einwilligung. Transaktionale E-Mails (Anmeldung, Zahlung) sind für die Vertragserfüllung erforderlich.</p>
+    <h2>9. E-Mail-Kommunikation</h2>
+    <p>Für den Versand von transaktionalen E-Mails (Bestätigung der E-Mail-Adresse, Freischaltung des Zugangs, Zurücksetzen des Kennworts, Zahlungsbestätigungen) nutzen wir <strong>Resend, Inc.</strong> (185 Alewife Brook Pkwy, Suite 210, Cambridge, MA 02138, USA). Resend verarbeitet dabei Ihre E-Mail-Adresse als Auftragsverarbeiter. Es besteht ein Auftragsverarbeitungsvertrag gemäß Art. 28 DSGVO. Resend ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+    <p><strong>Kontaktformular:</strong> Wenn Sie uns über das Kontaktformular schreiben, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht, um Ihre Anfrage zu beantworten; die Nachricht wird per E-Mail (Resend) an uns zugestellt und nicht auf der Website gespeichert. Zum Schutz vor Missbrauch und unerwünschter Werbung stellt der Dienst Cloudflare Turnstile (Cloudflare, siehe Abschnitt Hosting) beim Öffnen des Kontaktfensters fest, ob das Formular von einem Menschen ausgefüllt wird; dazu wird ein Programm von challenges.cloudflare.com geladen, und Cloudflare verarbeitet Ihre IP-Adresse sowie technische Angaben zu Browser und Gerät. Dasselbe gilt für das Registrierungsformular. Außerdem wird der Inhalt der Nachricht automatisch auf Merkmale von Werbung geprüft; als Werbung erkannte Nachrichten werden nicht zugestellt und nicht gespeichert. Rechtsgrundlage: Art. 6 Abs. 1 lit. b bzw. f DSGVO.</p>
+    <p>Wir versenden keine Werbe-E-Mails ohne ausdrückliche Einwilligung. Transaktionale E-Mails sind für die Vertragserfüllung erforderlich.</p>
     <p>Datenschutzerklärung Resend: <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener">resend.com/legal/privacy-policy</a></p>
     <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).</p>
   </div>
 
   <div id="cookies" class="section">
-    <h2>9. Cookies & lokale Speicherung</h2>
+    <h2>10. Cookies & lokale Speicherung</h2>
     <h3>Technisch notwendige Cookies</h3>
     <p>Wir setzen ausschließlich technisch notwendige Cookies. Es werden keine Tracking-, Analyse- oder Werbe-Cookies verwendet.</p>
     <ul>
-      <li><strong>skipi_session</strong> – verschlüsseltes Session-Cookie, 30 Tage, httpOnly, Secure</li>
+      <li><strong>skipi_session</strong> – signiertes Session-Cookie, 30 Tage, httpOnly, Secure</li>
+      <li><strong>skipi_pending</strong> – Zwischenschritt der Zwei-Faktor-Anmeldung, 10 Minuten, httpOnly, Secure</li>
+      <li><strong>skipi_ms_oauth</strong> – Schutz der Anmeldung mit Microsoft, 10 Minuten, httpOnly, Secure</li>
+      <li><strong>skipi_app</strong> – merkt sich während der Anmeldung, dass sie aus einer Skipi-App gestartet wurde</li>
     </ul>
     <h3>Lokaler Browser-Speicher</h3>
-    <p>Die App speichert Benutzereinstellungen (z. B. Dark/Light-Mode) im lokalen Browser-Speicher (localStorage). Diese Daten verbleiben ausschließlich auf Ihrem Gerät und werden nicht an uns übertragen.</p>
+    <p>Die App speichert Einstellungen (z. B. Dark/Light-Mode, Sprache) im lokalen Browser-Speicher (localStorage) und legt geladene Fotos zur schnelleren Bearbeitung im Browser-Speicher (IndexedDB) ab. Diese Daten verbleiben auf Ihrem Gerät und werden nicht an uns übertragen.</p>
     <p><strong>Rechtsgrundlage:</strong> § 25 Abs. 2 TDDDG (technisch notwendig).</p>
   </div>
 
+  <div id="website" class="section">
+    <h2>11. Schriften und Video auf der Website</h2>
+    <ul>
+      <li><strong>Adobe Fonts</strong> (skipi.cloud): Schriften werden beim Aufruf von use.typekit.net geladen. Dabei erhält Adobe Systems Software Ireland Limited (4–6 Riverwalk, Citywest Business Campus, Dublin 24, Irland; Muttergesellschaft Adobe Inc., USA) Ihre IP-Adresse und technische Angaben zum Browser. <a href="https://www.adobe.com/de/privacy/policies/adobe-fonts.html" target="_blank" rel="noopener">Datenschutzhinweise Adobe Fonts</a></li>
+      <li><strong>Google Fonts</strong> (app.skipi.cloud): Die App lädt die Schrift „Nunito Sans“ von fonts.googleapis.com. Dabei erhält Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland; Muttergesellschaft Google LLC, USA) Ihre IP-Adresse und technische Angaben zum Browser.</li>
+      <li><strong>Cloudflare Stream</strong> (skipi.cloud): Das Demo-Video wird von Cloudflare Stream (cloudflarestream.com) eingebettet und geladen, sobald der Video-Bereich sichtbar wird. Cloudflare verarbeitet dabei Ihre IP-Adresse und technische Angaben zum Abspielen.</li>
+    </ul>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (einheitliche Darstellung und Bereitstellung des Demo-Videos). Für Übermittlungen in die USA gelten das EU-US Data Privacy Framework bzw. die Standardvertragsklauseln der EU-Kommission.</p>
+  </div>
+
   <div id="dritte" class="section">
-    <h2>10. Drittanbieter-Übersicht</h2>
+    <h2>12. Drittanbieter-Übersicht</h2>
     <p>Folgende Drittanbieter werden eingesetzt:</p>
     <ul>
-      <li><strong>Cloudflare, Inc.</strong> – Hosting, CDN, Datenbank · EU-US DPF ✓</li>
-      <li><strong>Google Cloud EMEA Ltd.</strong> – Vision API (OCR), Vertex AI · AVV gemäß Art. 28 DSGVO ✓</li>
-      <li><strong>PayPal (Europe) S.à r.l.</strong> – Zahlungsabwicklung · EU-Unternehmen ✓</li>
-      <li><strong>Resend, Inc.</strong> – E-Mail-Versand · EU-US DPF ✓</li>
+      <li><strong>Cloudflare, Inc.</strong> (USA) – Hosting, CDN, Datenbank, Bildablage, Workers AI, AI Gateway, Turnstile, Stream · EU-US DPF</li>
+      <li><strong>Google Cloud EMEA Ltd.</strong> (Irland; Google LLC, USA) – Vision API (OCR, globaler Endpunkt), Vertex AI (europe-west1) · AVV gemäß Art. 28 DSGVO</li>
+      <li><strong>Amazon Web Services EMEA SARL</strong> (Luxemburg; Amazon Web Services, Inc., USA) – Rekognition (Gesichtserkennung, biometrische Daten) · EU-US DPF</li>
+      <li><strong>Anthropic, PBC</strong> (USA) – Claude, aufgerufen über Cloudflare</li>
+      <li><strong>Thinking Machines Lab, Inc.</strong> (USA) – Modell Inkling 2 Small, ausgeführt in Cloudflare Workers AI</li>
+      <li><strong>Microsoft Ireland Operations Ltd.</strong> (Irland; Microsoft Corporation, USA) – Anmeldung mit Microsoft-Konto</li>
+      <li><strong>PayPal (Europe) S.à r.l.</strong> (Luxemburg) – Zahlungsabwicklung</li>
+      <li><strong>Resend, Inc.</strong> (USA) – E-Mail-Versand · EU-US DPF</li>
+      <li><strong>Adobe Systems Software Ireland Ltd.</strong> (Irland; Adobe Inc., USA) – Adobe Fonts auf skipi.cloud</li>
+      <li><strong>Google Ireland Ltd.</strong> (Irland; Google LLC, USA) – Google Fonts in der App</li>
     </ul>
-    <p>Mit allen Auftragsverarbeitern bestehen Verträge gemäß Art. 28 DSGVO. Beim Transfer in Drittländer (USA) stützen wir uns auf das EU-US Data Privacy Framework oder Standardvertragsklauseln der EU-Kommission.</p>
+    <p>Beim Transfer in Drittländer (USA) stützen wir uns auf das EU-US Data Privacy Framework oder Standardvertragsklauseln der EU-Kommission.</p>
   </div>
 
   <div class="section">
     <h2>Aktualität</h2>
-    <p>Diese Datenschutzerklärung ist aktuell gültig und hat den Stand Dezember 2026. Durch die Weiterentwicklung unserer Website und Angebote oder aufgrund geänderter gesetzlicher bzw. behördlicher Vorgaben kann es notwendig werden, diese Datenschutzerklärung zu ändern.</p>
+    <p>Diese Datenschutzerklärung hat den Stand 6. Dezember 2026. Durch die Weiterentwicklung unserer Website und Angebote oder aufgrund geänderter gesetzlicher bzw. behördlicher Vorgaben kann es notwendig werden, diese Datenschutzerklärung zu ändern.</p>
   </div>
 </div>
 <footer>

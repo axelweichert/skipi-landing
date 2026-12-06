@@ -1,5 +1,12 @@
 # Changelog – Skipi Landing Page
 
+## [1.3.85] – 2026-12-06 (OWL-2709)
+- „Warum Skipi“ (alle 6 Sprachen): kein Vergleich mit anderen Tools mehr; neu „Skipi erkennt neben der Startnummer auch Fahrzeugoptik und Gesichter.“
+- „Über uns“ (alle 6 Sprachen): „proprietär“ gestrichen, die KI-Systeme bauen auf KI-Diensten führender Cloud-Anbieter auf; „Daten bleiben in Europa“ ersetzt durch „Verarbeitung nach DSGVO“ (R2-Ablagen liegen laut Cloudflare in Nordamerika, Google Vision und KI-Anbieter teils in den USA).
+- Workflow: „Z. B. 30 Minuten statt 4–6 Stunden“, Zeiten mit „ca.“ als Beispiel gekennzeichnet (alle 6 Sprachen).
+- Backup-Zubuchoption, FAQ, Schema.org, llms.txt/llms-full.txt: keine Aussage „in der EU“ bzw. „nutzergetrennt“ mehr; Bildgrößen richtig (Startnummer max. 1.600 px, Bildanalyse im Browser bis 4.096 px).
+- Datenschutzerklärung an den Betrieb angepasst: Gesichtserkennung mit AWS Rekognition (IndexFaces, SearchFacesByImage, DetectFaces) als biometrische Daten nach Art. 9 DSGVO, gemeinsame Collections skipi-drivers und skipi-persons, Region, Löschung; alle KI-Dienste mit Sitz (Google Vision global, Vertex AI europe-west1, Claude, Inkling 2 Small über Cloudflare AI Gateway); Speicherorte D1/R2; Anmeldung mit Kennwort, Microsoft, TOTP und Passkey statt Magic Link; Adobe Fonts, Google Fonts, Cloudflare Stream; Cookies; Stand 6. Dezember 2026.
+
 ## [1.3.84] – 2026-12-06 (OWL-2733)
 - Datenschutz: Abschnitt 6 nennt jetzt auch Claude (Anthropic) und weitere KI-Modelle über Cloudflare. Neu ist ein Hinweis nach der KI-Verordnung, dass erkannte Startnummern und Zuordnungen KI-Ergebnisse sind. Stand Dezember 2026.
 
