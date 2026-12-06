@@ -1,5 +1,8 @@
 # Changelog – Skipi Landing Page
 
+## [1.3.84] – 2026-12-06 (OWL-2733)
+- Datenschutz: Abschnitt 6 nennt jetzt auch Claude (Anthropic) und weitere KI-Modelle über Cloudflare. Neu ist ein Hinweis nach der KI-Verordnung, dass erkannte Startnummern und Zuordnungen KI-Ergebnisse sind. Stand Dezember 2026.
+
 ## [1.3.83] – 2026-12-02 (OWL-2676)
 - „Für macOS laden“ liefert jetzt die notarisierte DMG (Skipi-mac.dmg) statt der Zip-Datei. Hinweistext in allen sechs Sprachen angepasst. Die Zip-Datei bleibt erreichbar.
 
