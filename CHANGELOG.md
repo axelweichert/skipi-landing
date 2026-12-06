@@ -1,5 +1,8 @@
 # Changelog – Skipi Landing Page
 
+## [1.3.86] – 2026-12-07 (OWL-2709)
+- Datenschutzerklärung: Referenzbilder, Personenbilder und Backups liegen jetzt in R2 mit EU-Bindung (Skipi 2.4.62), nicht mehr in Nordamerika.
+
 ## [1.3.85] – 2026-12-06 (OWL-2709)
 - „Warum Skipi“ (alle 6 Sprachen): kein Vergleich mit anderen Tools mehr; neu „Skipi erkennt neben der Startnummer auch Fahrzeugoptik und Gesichter.“
 - „Über uns“ (alle 6 Sprachen): „proprietär“ gestrichen, die KI-Systeme bauen auf KI-Diensten führender Cloud-Anbieter auf; „Daten bleiben in Europa“ ersetzt durch „Verarbeitung nach DSGVO“ (R2-Ablagen liegen laut Cloudflare in Nordamerika, Google Vision und KI-Anbieter teils in den USA).
