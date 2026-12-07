@@ -1,6 +1,6 @@
 # Changelog – Skipi Landing Page
 
-## 1.3.88 – 07.12.2026
+## [1.3.88] – 2026-12-07 (OWL-2755)
 - Downloads: Skipi für Mac 1.0.3 und für Windows 1.0.1 mit neuem App-Symbol „Sk“.
 
 ## [1.3.87] – 2026-12-07 (OWL-2709)
