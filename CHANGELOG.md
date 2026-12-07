@@ -1,5 +1,8 @@
 # Changelog – Skipi Landing Page
 
+## 1.3.88 – 07.12.2026
+- Downloads: Skipi für Mac 1.0.3 und für Windows 1.0.1 mit neuem App-Symbol „Sk“.
+
 ## [1.3.87] – 2026-12-07 (OWL-2709)
 - Mac-Download auf Skipi für Mac 1.0.2 (notarisierte DMG) aktualisiert; Anzeige „Version 1.0.2 · 1,3 MB“ statt „1.0.0“. FAQ, llms.txt und llms-full.txt verlinken die DMG statt der Zip-Datei.
 
