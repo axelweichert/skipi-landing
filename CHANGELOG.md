@@ -1,5 +1,8 @@
 # Changelog – Skipi Landing Page
 
+## [1.3.87] – 2026-12-07 (OWL-2709)
+- Mac-Download auf Skipi für Mac 1.0.2 (notarisierte DMG) aktualisiert; Anzeige „Version 1.0.2 · 1,3 MB“ statt „1.0.0“. FAQ, llms.txt und llms-full.txt verlinken die DMG statt der Zip-Datei.
+
 ## [1.3.86] – 2026-12-07 (OWL-2709)
 - Datenschutzerklärung: Referenzbilder, Personenbilder und Backups liegen jetzt in R2 mit EU-Bindung (Skipi 2.4.62), nicht mehr in Nordamerika.
 

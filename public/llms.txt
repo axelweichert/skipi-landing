@@ -5,7 +5,7 @@
 Skipi ist ein SaaS-Tool für Browser, Mac, Windows und Linux, das Motorsport-Fotografen dabei hilft, ihre Fotos automatisch zu indexieren und mit Metadaten anzureichern. Die Software erkennt Startnummern, ordnet Fahrer zu und schreibt Keywords direkt in JPEG-Dateien – ohne Installation, ohne Upload der Originalbilder. Skipi läuft im Browser ohne Installation oder als eigene Mac-App.
 
 ## Kernfunktionen
-- **Skipi für Mac**: Native macOS-App (ab macOS 14, Apple-Chip und Intel) mit derselben Erkennung und demselben Konto, Download unter https://skipi.cloud/download/Skipi-mac.zip
+- **Skipi für Mac**: Native macOS-App (ab macOS 14, Apple-Chip und Intel) mit derselben Erkennung und demselben Konto, Download unter https://skipi.cloud/download/Skipi-mac.dmg
 - **Skipi für Windows**: Native Windows-App (Windows 10 und 11, 64 Bit) mit derselben Erkennung und demselben Konto, Download unter https://skipi.cloud/download/Skipi-windows.zip
 - **Skipi für Linux**: Native Linux-App (x64, z. B. Ubuntu, Fedora, Debian) mit derselben Erkennung und demselben Konto, Download unter https://skipi.cloud/download/Skipi-linux.tar.gz
 - **SuperMatch AI Bilderkennung**: Erkennt Startnummern automatisch, ordnet Fahrer zu, schreibt XMP/IPTC-Metadaten direkt in JPEG-Dateien

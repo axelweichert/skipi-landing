@@ -99,7 +99,7 @@ Token-Richtwerte: Club-Event 200–500 Token, NLS-Wochenende 500–1.500 Token, 
 
 ## Technische Spezifikation
 
-- **Plattform:** Browser ohne Installation, dazu native Mac-App (ab macOS 14, Download https://skipi.cloud/download/Skipi-mac.zip) und native Windows-App (ab Windows 10, 64 Bit, Download https://skipi.cloud/download/Skipi-windows.zip) und native Linux-App (x64, Download https://skipi.cloud/download/Skipi-linux.tar.gz)
+- **Plattform:** Browser ohne Installation, dazu native Mac-App (ab macOS 14, Download https://skipi.cloud/download/Skipi-mac.dmg) und native Windows-App (ab Windows 10, 64 Bit, Download https://skipi.cloud/download/Skipi-windows.zip) und native Linux-App (x64, Download https://skipi.cloud/download/Skipi-linux.tar.gz)
 - **Browser:** Google Chrome (empfohlen), Chromium-basierte Browser
 - **Datensicherheit:** Originalfotos werden nicht hochgeladen; nur komprimierte Thumbnails (Startnummer-Lesen max. 1.600 px, Bildanalyse im Browser bis 4.096 px) für KI-Analyse
 - **Infrastruktur:** Cloudflare (Datenbank in Westeuropa), Verarbeitung nach DSGVO
